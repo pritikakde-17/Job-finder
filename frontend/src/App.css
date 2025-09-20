@@ -1,0 +1,6 @@
+.App { text-align: center; font-family: Arial, sans-serif; padding: 20px; }
+.search-box input { margin: 5px; padding: 8px; }
+.search-box button { padding: 8px 16px; cursor: pointer; }
+.results { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.job-card { border: 1px solid #ccc; border-radius: 8px; padding: 10px; width: 250px; text-align: left; }
+.job-card h3 { margin: 0 0 5px 0; }
